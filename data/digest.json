@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-02T04:40:04.359224Z",
+ "updated": "2026-12-03T04:40:03.557007Z",
  "issues": [
+  {
+   "date": "2026-12-03",
+   "intro": "За сутки в ИИ-новостях доминировали сразу три темы: новые релизы крупных моделей и агентных инструментов, усиление регулирования и контроля вокруг ИИ, а также корпоративные и юридические конфликты вокруг доступа к моделям и их использования. На фоне этого отдельно выделяются крупные инфраструктурные ставки и практические кейсы внедрения ИИ в разработку и бизнес-процессы.",
+   "stories": [
+    {
+     "title": "Google выпустила Gemini 4 Live с ускоренным голосовым режимом",
+     "summary": "Google представила Gemini 4 Live — новую версию голосовой модели, которую компания называет в три раза быстрее предыдущего поколения. Обновление также добавляет proactive video: модель сможет анализировать живую камеру или экран и отвечать в режиме реального времени. Google отдельно говорит о расширении сценариев для Gemini Live, Google AI Studio и будущих устройств с интеллектуальными очками.",
+     "why": "Это важный шаг в сторону более естественных и быстрых мультимодальных интерфейсов. Для рынка это сигнал, что гонка смещается от просто больших моделей к интерактивным и проактивным ассистентам.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "tag": "модели",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      },
+      {
+       "name": "9to5Google",
+       "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI вернула доступ Cursor после сделки со SpaceX",
+     "summary": "OpenAI отказалась от прежнего решения отключить доступ Cursor, после того как заключила новое соглашение со SpaceX. По условиям сделки модели OpenAI останутся доступны в Grok Build, а доступ к моделям Astra будет расширен для большего числа разработчиков и компаний. В соглашение также вошли дополнительные меры защиты того, как модели и их ответы могут использоваться.",
+     "why": "Сделка показывает, насколько хрупкими остаются каналы доступа к ИИ-моделям для разработчиков. Для аудитории это пример того, как бизнес-решения и контрактные споры напрямую влияют на доступность инструментов.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "tag": "партнёрства",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
+      }
+     ]
+    },
+    {
+     "title": "Конгресс усиливает давление на Nvidia и Дженсена Хуанга",
+     "summary": "Конгресс США продолжает жестко допрашивать Nvidia и Дженсена Хуанга о рисках для национальной безопасности, связанных с экспортом чипов и отношениями с китайскими партнёрами. На слушаниях гендиректор компании и её юристы давали ответы, которые, по словам законодателей и СМИ, лишь усиливали новые вопросы. Тема, судя по всему, будет тянуться и дальше, включая новые разбирательства в следующем году.",
+     "why": "Это один из главных сигналов о том, что ИИ становится темой национальной безопасности, а не только технологического бизнеса. Для отрасли такие разбирательства могут влиять на экспорт, цепочки поставок и стратегию всех компаний, работающих с передовыми чипами.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+     "tag": "регулирование",
+     "extra": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/nvidia-jensen-huang-congress-news-updates-12-01-2026-13a10c1e8a985e62f87bcf6a2bfc23ae"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/01/nx-s1-6048759/congress-nvidia-jensen-huang-hearings"
+      },
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/"
+      }
+     ]
+    },
+    {
+     "title": "На OpenAI пожаловались в ООН из-за выбросов и прав человека",
+     "summary": "В ООН подали жалобу, в которой OpenAI обвиняют в значительном климатическом следе, а оценка в обращении указывает, что к 2030 году компания может генерировать выбросы на уровне средней страны. Истцы связывают быстрый рост ИИ-инфраструктуры с вопросами прав человека и экологической ответственности. Это выводит дискуссию об ИИ за пределы качества моделей и в плоскость затрат на энергию и эмиссии.",
+     "why": "Экология и энергопотребление становятся новым фронтом критики ИИ-индустрии. Для аудитории важно, что оценка технологий теперь включает не только производительность, но и их социальную цену.",
+     "source": "WIRED AI",
+     "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+      }
+     ]
+    },
+    {
+     "title": "AWS впервые запускает Claude для on-premises-развёртывания",
+     "summary": "AWS впервые делает Claude доступным on-premises через свою полностью управляемую инфраструктуру AI Factories. Это означает, что корпоративные клиенты смогут разворачивать модель в собственных дата-центрах, а не только через облако. Параллельно индустрия продолжает наращивать инфраструктуру под крупные ИИ-нагрузки и долгие агентные сценарии.",
+     "why": "Это важный шаг для компаний с жёсткими требованиями к данным, комплаенсу и задержкам. Для рынка enterprise AI это расширяет выбор между облачным и локальным использованием моделей.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+     "tag": "инфраструктура",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      },
+      {
+       "name": "NVIDIA Blog",
+       "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-03T04:43:52.126882Z",
+   "generated_label": "03.12.2026 07:43"
+  },
   {
    "date": "2026-12-02",
    "intro": "Главная тема суток — смещение ИИ от отдельных моделей к инфраструктуре: агентные системы, open-weight релизы, безопасность и новые способы встраивания ИИ в продукты и вычислительные платформы. На фоне этого особенно заметны шаги Google, Amazon и NVIDIA, а также рост внимания к рискам prompt injection и применению ИИ-агентов в реальных рабочих процессах.",
@@ -2784,108 +2882,6 @@
    ],
    "generated_at": "2026-11-04T04:55:58.812837Z",
    "generated_label": "04.11.2026 07:55"
-  },
-  {
-   "date": "2026-11-03",
-   "intro": "Главная тема суток — ускорение индустрии вокруг практического ИИ: от запусков потребительских продуктов и новых агентских сценариев до вопросов безопасности, стоимости и инфраструктуры. Параллельно заметно усиливается фокус на том, как ИИ встраивается в реальные рабочие процессы, и кто платит за его масштабирование.",
-   "stories": [
-    {
-     "title": "Google запускает Dreambeans в Индии на 13–14 языках",
-     "summary": "Google вывел экспериментальный сервис Dreambeans в Индию и добавил поддержку 13–14 местных языков, сделав продукт доступным для широкой аудитории. Приложение генерирует персонализированные иллюстрированные истории на основе данных из связанных сервисов Google, без необходимости вводить запрос вручную.",
-     "why": "Это важный сигнал о том, как ИИ-продукты выходят за пределы англоязычного рынка и становятся массовым consumer-сервисом. Для рынка это также пример того, как экосистема данных Google превращается в основу новых AI-форматов.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/",
-     "tag": "продукты",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/02/google-takes-dreambeans-to-india-in-bid-to-bring-ai-generated-personal-stories-to-the-masses/"
-      },
-      {
-       "name": "Google AI Blog",
-       "url": "https://blog.google/intl/en-in/products/dreambeans-is-now-available-to-everyone-in-india/"
-      },
-      {
-       "name": "Gadgets 360",
-       "url": "https://www.gadgets360.com/apps/news/google-dreambeans-app-india-launch-ai-powered-personalised-stories-features-12274407"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic предупреждает о близости к порогу RSI",
-     "summary": "Anthropic в обновленных раскрытиях рисков заявила, что может вскоре приблизиться к собственному определению RSI — recursive self-improvement, то есть ускорения прогресса за счет ИИ, помогающего строить более сильные модели. При этом компания уточнила, что ни одна из текущих моделей этот порог не перешла, а человеческий контроль в R&D сохраняется.",
-     "why": "Это один из самых сильных публичных сигналов, что лаборатории уже обсуждают не только возможности моделей, но и риск ускоренного самосовершенствования. Для аудитории ИИ-рынка это важная рамка: безопасность и контроль становятся частью стратегии, а не отдельной темой.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/"
-      },
-      {
-       "name": "OpenAI News",
-       "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
-      }
-     ]
-    },
-    {
-     "title": "xAI урезает лимиты Grok Bot из-за экономики сервиса",
-     "summary": "Илон Маск снизил лимиты Grok Bot, объяснив это тем, что стоимость обслуживания агента слишком высока относительно выручки. На фоне этого xAI фактически сигнализирует, что даже популярные агентские продукты могут быть экономически тяжелыми при высокой нагрузке.",
-     "why": "Это показывает, что масштабирование ИИ упирается не только в качество моделей, но и в unit economics. Для читателей это полезный индикатор того, как быстро агентные продукты могут стать дорогими в эксплуатации.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/02/elon-musk-throttles-grok-bot-limits-due-to-unsustainably-high-costs/"
-      },
-      {
-       "name": "Технологический Суверенитет",
-       "url": "https://t.me/tsingular/9120"
-      }
-     ]
-    },
-    {
-     "title": "OpenAI усиливает киберзащиту и повышает bug bounty",
-     "summary": "OpenAI объявила о расширении программы bug bounty и заметно увеличила вознаграждения за критические находки. Одновременно компания готовит новый внутренний security sprint, в котором будет использовать ИИ для тестирования и укрепления собственных систем.",
-     "why": "Это важный маркер зрелости рынка: ведущие лаборатории начинают системно инвестировать в оборону так же серьезно, как и в продукт. Для индустрии это означает рост спроса на исследователей безопасности и на практики red teaming.",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "OpenAI News",
-       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
-      },
-      {
-       "name": "OpenAI News",
-       "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
-      }
-     ]
-    },
-    {
-     "title": "Появляются безопасные шлюзы для доступа ИИ к инфраструктуре",
-     "summary": "Автор проекта GateRook показал локальный MCP-шлюз, который дает ИИ-агентам доступ к базам, логам и серверам, но ограничивает действия и требует подтверждения изменений. Идея в том, чтобы дать модели полезный доступ к рабочей инфраструктуре, не открывая ей произвольный контроль над ней.",
-     "why": "Это практический ответ на главный вопрос enterprise-ИИ: как дать агентам реальные полномочия, не потеряв контроль. Такие решения формируют новый слой инфраструктуры между моделью и production-системами.",
-     "source": "Хабр: ИИ",
-     "url": "https://habr.com/ru/articles/1102946/?utm_campaign=1102946&utm_source=habrahabr&utm_medium=rss",
-     "tag": "инструменты",
-     "extra": [
-      {
-       "name": "Habr: ИИ",
-       "url": "https://habr.com/ru/articles/1102946/?utm_campaign=1102946&utm_source=habrahabr&utm_medium=rss"
-      },
-      {
-       "name": "Habr: ИИ",
-       "url": "https://habr.com/ru/articles/1102936/?utm_campaign=1102936&utm_source=habrahabr&utm_medium=rss"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-03T04:57:28.452679Z",
-   "generated_label": "03.11.2026 07:57"
   }
  ]
 }
