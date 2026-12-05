@@ -1,6 +1,100 @@
 {
- "updated": "2026-12-04T04:40:03.722952Z",
+ "updated": "2026-12-05T04:40:03.820707Z",
  "issues": [
+  {
+   "date": "2026-12-05",
+   "intro": "Главные темы дня — финансовая и управленческая турбулентность вокруг лидеров ИИ-рынка, новые сигналы о смене подхода к применению генеративного ИИ и продолжающееся смещение фокуса в сторону инфраструктуры, чипов и корпоративного внедрения. В ленте также заметны вопросы безопасности, приватности и зрелости ИИ-агентов, которые все чаще переходят из экспериментов в реальные процессы.",
+   "stories": [
+    {
+     "title": "Nvidia просрочила отчётность на фоне расследования вокруг Хуанга",
+     "summary": "Nvidia подала уведомление о просрочке квартальной отчётности и объяснила это внутренними проблемами контроля — в том числе вопросом «tone at the top». На фоне продолжающегося расследования вокруг Дженсена Хуанга компания фактически признала управленческий сбой и взяла дополнительное время на 10-Q.",
+     "why": "Это важный сигнал для всей ИИ-индустрии: Nvidia остаётся ключевым поставщиком инфраструктуры, и любые проблемы вокруг неё мгновенно влияют на рынок. История показывает, что в эпоху ИИ корпоративное управление и комплаенс уже не менее важны, чем сами модели.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "tag": "чипы",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/"
+      }
+     ]
+    },
+    {
+     "title": "Выручка OpenAI застыла около $50 млрд в годовом выражении",
+     "summary": "По сообщениям, годовая выручка OpenAI держится примерно на уровне $50 млрд, при этом квартальные показатели были почти без роста. Компания также упоминала проблему биллинга у двух новых frontier-моделей, а рекламная выручка, по данным источников, может улучшаться.",
+     "why": "Для рынка ИИ это один из главных индикаторов, насколько быстро монетизируются передовые модели и сервисы вокруг них. Если рост выручки замедляется, это усиливает вопросы о стоимости инфраструктуры и устойчивости текущей гонки.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "tag": "бизнес",
+     "extra": [
+      {
+       "name": "StockAnalysis",
+       "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+      },
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      }
+     ]
+    },
+    {
+     "title": "TSMC расширяет производство чипов в Аризоне",
+     "summary": "TSMC объявила о расширении своего аризонского проекта и сообщила о дополнительных инвестициях в американское производство чипов. Компания также начала строительство пятой фабрики в Аризоне, что укрепляет её роль в цепочке поставок для ИИ-ускорителей.",
+     "why": "ИИ-гонка упирается не только в модели, но и в физические мощности: без чипов не будет ни обучения, ни инференса. Расширение TSMC показывает, что индустрия продолжает вкладываться в фундамент ИИ-экономики.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "tag": "инфраструктура",
+     "extra": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
+      },
+      {
+       "name": "TSMC PR",
+       "url": "https://pr.tsmc.com/english/news/3358"
+      }
+     ]
+    },
+    {
+     "title": "Chamberlain оставляет за собой право обучать ИИ на пользовательских данных",
+     "summary": "Chamberlain Group меняет условия использования своих сервисов так, что получает широкую лицензию на пользовательские данные и право использовать их для обучения ИИ. Новые правила вступят в силу 6 января 2027 года и затрагивают устройства и сервисы MyQ, LiftMaster и Chamberlain.",
+     "why": "Это показательный пример того, как ИИ всё глубже проникает в бытовые устройства и сервисы, а данные пользователей становятся топливом для обучения. Для аудитории это важный сигнал о рисках приватности и скрытых изменениях в условиях сервиса.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+     "tag": "приватность",
+     "extra": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI открывает льготный доступ к ChatGPT Enterprise для Калифорнии",
+     "summary": "OpenAI объявила о расширении доступа к ChatGPT Enterprise для государственных служащих Калифорнии на специальных условиях. Для подходящих агентств снижены издержки на платформу и usage, что делает внедрение корпоративного ИИ в госсекторе заметно проще.",
+     "why": "Это один из самых заметных примеров проникновения ИИ в государственный сектор на институциональном уровне. Такие программы часто задают шаблон для других штатов и стран, где тоже ищут быстрые способы внедрять ИИ без долгих пилотов.",
+     "source": "OpenAI News",
+     "url": "https://openai.com/index/expanding-ai-access-california-government",
+     "tag": "внедрение",
+     "extra": [
+      {
+       "name": "OpenAI News",
+       "url": "https://openai.com/index/expanding-ai-access-california-government"
+      },
+      {
+       "name": "AWS Machine Learning",
+       "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-05T04:55:59.230053Z",
+   "generated_label": "05.12.2026 07:55"
+  },
   {
    "date": "2026-12-04",
    "intro": "Главная тема дня — одновременно два мощных сюжета: новые фронтирные модели и растущее внимание к рискам вокруг ИИ-инфраструктуры, безопасности и регулирования. На фоне громких корпоративных анонсов и исследовательских релизов заметно усилился фокус на том, как ИИ влияет на цепочки поставок, энергопотребление и публичную политику.",
@@ -2776,104 +2870,6 @@
    ],
    "generated_at": "2026-11-06T05:18:32.256166Z",
    "generated_label": "06.11.2026 08:18"
-  },
-  {
-   "date": "2026-11-05",
-   "intro": "Главная тема дня — ускоряющаяся гонка за AI‑инфраструктуру и инструменты для разработки: крупные игроки покупают стартапы, меняют бюджеты и спорят о том, как именно ИИ должен встроиться в продукты, рабочие процессы и даже политику. Параллельно усиливается контрдвижение вокруг дата-центров, образования и эффективности ИИ‑агентов в реальных сценариях.",
-   "stories": [
-    {
-     "title": "Meta покупает стартап Conductor для параллельного кодинга",
-     "summary": "Meta приобрела Conductor — стартап для параллельной работы нескольких ИИ‑агентов в задачах программирования. Сделка усиливает конкуренцию вокруг AI‑инструментов для разработки, где уже активно соперничают OpenAI, Anthropic и другие игроки.",
-     "why": "Это прямой сигнал, что рынок ИИ‑инструментов для разработчиков продолжает консолидироваться через M&A. Для аудитории AI Radar это важно как индикатор того, куда большие платформы вкладывают деньги и продуктовый фокус.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1026915/meta-conductor-acquisition"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/11/04/meta-acquires-ai-coding-startup-conductor"
-      }
-     ]
-    },
-    {
-     "title": "Apple режет бюджеты на внутренний ИИ",
-     "summary": "Apple сокращает бюджеты на внутреннее использование ИИ для инженерных команд. По данным источников, компания уже урезала дневные лимиты и рассматривает дальнейшее снижение расходов для части сотрудников.",
-     "why": "Это показывает, что даже крупнейшие технологические компании начинают жестче считать экономику ИИ внутри своих команд. Для рынка это важный сигнал о давлении на ROI и о том, как компании нормируют реальное потребление моделей.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/04/apple-is-reportedly-cutting-budgets-for-its-internal-ai-usage/",
-     "tag": "корпорации",
-     "extra": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-04/apple-cuts-internal-ai-usage-budgets-in-move-to-reduce-spending?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5MzgyMTg3MSwiZXhwIjoxNzk0NDI2NjcxLCJhcnRpY2xlSWQiOiJUTlhPMzdLSzNOWTkwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.efg5gZUg_bpWGkDdX9in4eLTEutSs8WX9rD17IHSi_o"
-      },
-      {
-       "name": "Reuters",
-       "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KCN3WF2TS?channel=frL012"
-      }
-     ]
-    },
-    {
-     "title": "После выборов назревает новый конфликт вокруг дата-центров",
-     "summary": "После выборов в США усиливается политический конфликт вокруг дата-центров и AI‑инфраструктуры. Противодействие строительству ЦОДов теперь звучит по обе стороны партийного спектра, а последствия уже заметны в ключевых регионах вроде Техаса.",
-     "why": "Дата‑центры — физическая база всего ИИ‑бума, поэтому политическое сопротивление напрямую влияет на скорость развития отрасли. Это важный сюжет для читателей, которые следят не только за моделями, но и за ограничениями их масштабирования.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/04/after-the-midterms-a-bigger-clash-over-data-centers-could-be-coming/",
-     "tag": "инфраструктура",
-     "extra": [
-      {
-       "name": "WIRED AI",
-       "url": "https://www.wired.com/story/the-results-are-in-voters-hate-data-centers/"
-      },
-      {
-       "name": "MIT Technology Review",
-       "url": "https://www.technologyreview.com/2026/11/04/1148043/texas-was-the-new-epicenter-of-the-ai-data-center-buildout-that-might-be-kaput/"
-      }
-     ]
-    },
-    {
-     "title": "OpenAI покупает Pierre Computer Company ради усиления Codex",
-     "summary": "OpenAI объявила о покупке Pierre Computer Company, разработчика open-source инструментов для работы с кодом. Компания заявляет, что сделка расширит возможности Codex для создания, понимания и ревью программного кода.",
-     "why": "Это усиливает тренд на превращение кодовых ассистентов в полноценные платформы разработки. Для аудитории это важно как признак того, что борьба за devtools становится одной из ключевых арен ИИ-рынка.",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/openai-to-acquire-pierre",
-     "tag": "кодинг",
-     "extra": [
-      {
-       "name": "OpenAI News",
-       "url": "https://openai.com/news/"
-      },
-      {
-       "name": "Axios",
-       "url": "https://www.axios.com/2026/11/04/meta-acquires-ai-coding-startup-conductor"
-      }
-     ]
-    },
-    {
-     "title": "Uber: сторонние ИИ‑агенты почти не используются для заказов",
-     "summary": "Uber сообщил, что за самый загруженный период прошлого квартала лишь четыре поездки были оформлены через сторонних ИИ‑агентов. Это ставит под сомнение массовую готовность потребителей делегировать бытовые действия автономным агентам.",
-     "why": "Это редкий пример публичной проверки реальной полезности агентных сценариев за пределами демонстраций. Новость важна, потому что показывает разрыв между хайпом вокруг агентов и их фактическим спросом у пользователей.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/"
-      },
-      {
-       "name": "AI Digest",
-       "url": "https://ai-digest.ru/uber-za-kvartal-storonnie-ii-agenty-zakazali-lish-chetyre-poezdki/"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-05T04:44:52.712057Z",
-   "generated_label": "05.11.2026 07:44"
   }
  ]
 }
