@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-05T04:40:03.820707Z",
+ "updated": "2026-12-06T04:40:03.816617Z",
  "issues": [
+  {
+   "date": "2026-12-06",
+   "intro": "Главная тема суток — ускорение гонки ИИ вокруг инфраструктуры, безопасности и реальных рабочих сценариев: от криптографической тревоги и реакции крупных компаний до практических инструментов для аналитики, генерации и локального развертывания моделей. Параллельно заметен сдвиг от «впечатляющих демо» к прикладным системам, где важны контроль, стоимость и надёжность.",
+   "stories": [
+    {
+     "title": "OpenAI и Anthropic нашли слабые места в интернет-криптографии",
+     "summary": "OpenAI и Anthropic сообщили, что независимо нашли слабые места в криптографии, которая защищает интернет, но подчёркнули, что речь не об «немедленной угрозе» для пользователей. Компании заявили, что уже ограничили доступ к результатам, усилили защиту самых мощных моделей и ускоряют переход на постквантовую криптографию.",
+     "why": "Это редкий случай, когда frontier-лаборатории публично сообщают о рисках на уровне базовой интернет-защиты. Для аудитории ИИ это важный сигнал: исследования безопасности моделей начинают влиять не только на продукты, но и на криптоинфраструктуру в целом.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+      },
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+      }
+     ]
+    },
+    {
+     "title": "YouTube урезает выплаты за полностью ИИ-музыку",
+     "summary": "YouTube объявил, что перестанет делиться подписочными выплатами с треками, которые полностью сгенерированы ИИ. При этом платформа не убирает такую музыку целиком, а вводит более жёсткое правило для распределения доходов между создателями.",
+     "why": "Это важный шаг в регулировании экономических стимулов вокруг генеративного контента. Решение YouTube может стать ориентиром для других платформ и повлиять на монетизацию ИИ-музыки и практики маркировки синтетических треков.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "tag": "контент",
+     "extra": [
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/technology/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+      },
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      }
+     ]
+    },
+    {
+     "title": "Palantir-скандал ударил по арт-площадке в Бруклине",
+     "summary": "Brooklyn art space Pioneer Works столкнулся с жёсткой критикой после того, как провёл праздничную вечеринку Palantir. Скандал быстро вырос до публичных извинений и отмены одного из мероприятий площадки.",
+     "why": "История показывает, что репутационные риски вокруг ИИ-компаний выходят далеко за пределы технологий и затрагивают культурные институции. Для индустрии это напоминание: общественное восприятие ИИ всё сильнее связано с политикой, этикой и социальной ответственностью.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "tag": "этика",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+      }
+     ]
+    },
+    {
+     "title": "Datasette получил ИИ-ассистента для анализа SQLite",
+     "summary": "Datasette Agent — это ИИ-помощник для анализа данных в SQLite, который умеет помогать с исследованием базы и даже дополнять визуализации аннотациями. Вместе с ним вышло обновление datasette-llm 0.2a0, которое встроило стандартные команды LLM прямо в Datasette через новый подкомандный интерфейс.",
+     "why": "Это хороший пример того, как ИИ встраивается в привычные рабочие инструменты, а не существует отдельно как чат-бот. Для разработчиков и аналитиков важен сам формат: агент становится интерфейсом к данным, а не просто генератором текста.",
+     "source": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+     "tag": "агенты",
+     "extra": [
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+      },
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+      }
+     ]
+    },
+    {
+     "title": "Qwen4 запустили на старой GTX 1070 с 45 токенами в секунду",
+     "summary": "Автор показал запуск Qwen4-35B-A3B на старой GTX 1070 и заявил о скорости до 45 токенов в секунду при сравнительно скромном бюджете сборки. Публикация фокусируется на практическом тюнинге, выборе движка и том, как выжать максимум из локального железа.",
+     "why": "Это важная демонстрация того, как быстро дешевеет вход в локальный ИИ-стек. Для аудитории, следящей за моделями и инфраструктурой, такой кейс показывает: серьёзные сценарии всё чаще можно запускать без облака и дорогих GPU.",
+     "source": "Хабр: Машинное обучение",
+     "url": "https://habr.com/ru/articles/1116430/?utm_campaign=1116430&utm_source=habrahabr&utm_medium=rss",
+     "tag": "локальные модели",
+     "extra": [
+      {
+       "name": "Хабр: Машинное обучение",
+       "url": "https://habr.com/ru/articles/1116430/?utm_campaign=1116430&utm_source=habrahabr&utm_medium=rss"
+      },
+      {
+       "name": "Технологический Суверенитет",
+       "url": "https://t.me/tsingular/9590"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-06T04:41:44.935776Z",
+   "generated_label": "06.12.2026 07:41"
+  },
   {
    "date": "2026-12-05",
    "intro": "Главные темы дня — финансовая и управленческая турбулентность вокруг лидеров ИИ-рынка, новые сигналы о смене подхода к применению генеративного ИИ и продолжающееся смещение фокуса в сторону инфраструктуры, чипов и корпоративного внедрения. В ленте также заметны вопросы безопасности, приватности и зрелости ИИ-агентов, которые все чаще переходят из экспериментов в реальные процессы.",
@@ -2772,104 +2874,6 @@
    ],
    "generated_at": "2026-11-07T05:07:23.865972Z",
    "generated_label": "07.11.2026 08:07"
-  },
-  {
-   "date": "2026-11-06",
-   "intro": "За последние сутки в ИИ-новостях доминировали три темы: новые агентные продукты и сценарии их применения, усиление внимания к безопасности и уязвимостям, а также инфраструктурные и регуляторные последствия масштабирования ИИ. Особенно заметны были анонсы от крупных игроков — OpenAI, Airbnb, Perplexity и Meta — на фоне обсуждений дата-центров, кибербезопасности и того, как ИИ проникает в рабочие и бытовые сценарии.",
-   "stories": [
-    {
-     "title": "OpenAI отказывается от NDA в проектах дата-центров",
-     "summary": "OpenAI объявила, что больше не будет использовать NDA с публичными чиновниками в проектах дата-центров и пообещала дополнительные обязательства перед местными сообществами. Компания заявила, что готова раскрывать планы строительства и брать на себя полную стоимость энергоснабжения и сопутствующей инфраструктуры.",
-     "why": "Это важный сигнал о том, что регулирование ИИ смещается от абстрактных дискуссий к конкретным правилам для инфраструктуры. Для рынка это означает рост давления на прозрачность, энергопотребление и отношения ИИ-компаний с местными сообществами.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
-     "tag": "инфраструктура",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda"
-      },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/05/openai-to-pay-for-data-center-power-after-election-shows-ai-concern.html"
-      }
-     ]
-    },
-    {
-     "title": "Perplexity выпустила Teammates для постоянной работы в команде",
-     "summary": "Perplexity представила Teammates — постоянных ИИ-агентов для работы, которые могут вести долгие задачи, координировать другие агенты и использовать память, проекты и инструменты пользователя. Новый продукт позиционируется как ответ OpenAI и Anthropic в сегменте рабочих агентов.",
-     "why": "Это показывает, как рынок быстро переходит от чат-ботов к ИИ-сотрудникам, которые берут на себя сквозные процессы. Для аудитории AI Radar это индикатор следующей волны конкуренции: не только модели, но и полноценные рабочие агентные платформы.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work"
-      },
-      {
-       "name": "Perplexity",
-       "url": "https://www.perplexity.ai/en-GB/hub/blog/teammates-are-agents-for-complex-ongoing-work"
-      }
-     ]
-    },
-    {
-     "title": "Airbnb готовит ИИ-агента для путешествий к 2027 году",
-     "summary": "Airbnb сообщила, что запустит собственного ИИ-агента для планирования и бронирования поездок в первой половине 2027 года. Агент должен помогать сравнивать варианты, управлять бронированиями и сопровождать пользователя во время поездки.",
-     "why": "Это важный пример того, как ИИ встраивается в массовые сервисы, а не остается только в корпоративных инструментах. Такой продукт может задать новый стандарт пользовательского опыта в travel-tech и показать, насколько агентные интерфейсы готовы к реальному рынку.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
-     "tag": "потребительские продукты",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/"
-      },
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings"
-      }
-     ]
-    },
-    {
-     "title": "OpenAI усиливает направление кибербезопасности",
-     "summary": "OpenAI выпустила новый кибербезопасностный модельный инструмент, который, по сообщениям, помог обнаружить сотни уязвимостей в Linux и десятки критических проблем в Firefox. Параллельно в подборке обсуждается, что компания продолжает усиливать акцент на киберзадачах и автономных пайплайнах безопасности.",
-     "why": "Кибербезопасность становится одним из главных полей применения ИИ, где ценность измеряется не демо, а найденными уязвимостями. Для индустрии это означает рост спроса на специализированные модели и более жесткую проверку их эффективности.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/"
-      },
-      {
-       "name": "Data Secrets",
-       "url": "https://t.me/data_secrets/10281"
-      }
-     ]
-    },
-    {
-     "title": "Claude получил инструмент для анализа личных финансов",
-     "summary": "Anthropic добавила в Claude инструмент Personal Finance, который позволяет подключать банковские и карточные счета через Plaid и задавать вопросы о расходах. Функция работает в режиме только чтения и нацелена на анализ финансов, а не на выполнение транзакций.",
-     "why": "Это еще один шаг к тому, чтобы ИИ-ассистенты стали повседневными интерфейсами для чувствительных данных. Для рынка важно, что конкуренция смещается в сторону доверия, интеграций и полезных прикладных сценариев, а не только качества ответов.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/",
-     "tag": "продукты",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool/"
-      },
-      {
-       "name": "ZDNET AI",
-       "url": "https://www.zdnet.com/innovation/personal-finance-claude-anthropic/"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-06T05:18:32.256166Z",
-   "generated_label": "06.11.2026 08:18"
   }
  ]
 }
