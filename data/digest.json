@@ -1,6 +1,112 @@
 {
- "updated": "2026-12-06T04:40:03.816617Z",
+ "updated": "2026-12-07T04:40:03.959424Z",
  "issues": [
+  {
+   "date": "2026-12-07",
+   "intro": "Главная тема суток — ускорение перехода ИИ-индустрии к агентным системам, при этом на первый план вышли и практические применения моделей, и вопросы безопасности, криптографии и монетизации контента. На фоне релизов и экспериментов с Claude, Qwen и Microsoft Freehand особенно заметен сдвиг: ИИ все чаще становится не просто моделью, а рабочим инструментом, который напрямую влияет на инфраструктуру, сервисы и рынок.",
+   "stories": [
+    {
+     "title": "OpenAI и Anthropic нашли слабые места в интернет-криптографии",
+     "summary": "OpenAI и Anthropic сообщили, что их исследователи независимо нашли уязвимости в части криптографии, защищающей интернет, и ускоряют миграцию собственных систем на постквантовые стандарты. Компании подчеркнули, что речь не идет о немедленной угрозе для пользователей и что их находки не затрагивают NIST-постквантовые схемы.",
+     "why": "Это один из самых заметных security-сигналов дня: ИИ-модели уже влияют не только на продукты, но и на базовую криптографическую инфраструктуру. Для аудитории ИИ-рынка это важный индикатор того, что гонка моделей все теснее связана с кибербезопасностью и post-quantum-переходом.",
+     "source": "Метаверсище и ИИще",
+     "url": "https://t.me/cgevent/17638",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+      },
+      {
+       "name": "CyberScoop",
+       "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/"
+      },
+      {
+       "name": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+      }
+     ]
+    },
+    {
+     "title": "YouTube урезает выплаты за полностью ИИ-музыку",
+     "summary": "YouTube начала демонтетизировать полностью сгенерированную ИИ музыку и добавляет инструменты для обнаружения голосовых имитаций. Решение совпало с более жесткой политикой других стриминговых платформ, которые тоже ограничивают выплаты за AI-контент.",
+     "why": "Это важный сигнал для всей креативной экономики: платформы начинают отделять «AI-slop» от авторского контента и менять правила монетизации. Для рынка ИИ это означает усиление давления на генеративные медиа-сервисы и рост роли детекторов и верификации происхождения контента.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "tag": "контент",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      },
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      },
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+      }
+     ]
+    },
+    {
+     "title": "Apple обдумывает App Store для ИИ-агентов",
+     "summary": "Сообщается, что Apple обсуждает создание отдельного App Store для ИИ-агентов и глубже интегрирует Siri с внешними сервисами. Идея может стать следующим шагом в превращении iPhone в агентскую платформу, где пользователи будут ставить не только приложения, но и автономные рабочие сценарии.",
+     "why": "Если Apple пойдет этим путем, агентные продукты получат новый канал дистрибуции и доверенную витрину рядом с мобильными приложениями. Это может серьезно изменить рынок ИИ-сервисов, особенно в части интеграций, разрешений и monetization-by-platform.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "tag": "агенты",
+     "extra": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement"
+      },
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      }
+     ]
+    },
+    {
+     "title": "Claude диагностировал поломку машины по звуку",
+     "summary": "Claude помог пользователю диагностировать неисправность автомобиля по двухминутной аудиозаписи: модель построила спектрограмму, выделила посторонний шум и указала на задний ступичный подшипник. Позже механик подтвердил диагноз, что сделало кейс заметным примером практической мультимодальности в бытовой диагностике.",
+     "why": "Это наглядный пример того, как LLM выходят за пределы текста и становятся полезными в реальных задачах. Для аудитории ИИ это подтверждение, что сильные мультимодальные модели уже могут заменять часть экспертной рутины в диагностике и поддержке.",
+     "source": "Хабр: ИИ",
+     "url": "https://habr.com/ru/articles/1116312/?utm_campaign=1116312&utm_source=habrahabr&utm_medium=rss",
+     "tag": "мультимодальность",
+     "extra": [
+      {
+       "name": "Хабр: ИИ",
+       "url": "https://habr.com/ru/articles/1116312/?utm_campaign=1116312&utm_source=habrahabr&utm_medium=rss"
+      },
+      {
+       "name": "r/ClaudeAI discussion",
+       "url": "https://www.reddit.com/r/ClaudeAI/"
+      }
+     ]
+    },
+    {
+     "title": "Qwen 4 запустили как локального кодинг-ассистента на старом ПК",
+     "summary": "Энтузиаст собрал домашний аналог Claude Code на старом железе и разогнал Qwen 4 с 35 млрд параметров до высокой скорости работы на GTX 1070 с помощью движка Strata. В материале утверждается, что локальная сборка позволяет использовать модель для программирования без подписок и лимитов, а также работать с большим контекстом.",
+     "why": "Это важный маркер зрелости open-weight моделей и локального инференса: мощные ассистенты становятся доступнее без облака. Для разработчиков и энтузиастов это означает более дешевый вход в агентные сценарии и рост спроса на оптимизированные рантаймы.",
+     "source": "Пет проект",
+     "url": "https://t.me/petsproject/4969",
+     "tag": "локальные модели",
+     "extra": [
+      {
+       "name": "Пет проект",
+       "url": "https://t.me/petsproject/4969"
+      },
+      {
+       "name": "Хабр: Машинное обучение",
+       "url": "https://habr.com/ru/articles/1116646/?utm_campaign=1116646&utm_source=habrahabr&utm_medium=rss"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-07T04:41:39.609972Z",
+   "generated_label": "07.12.2026 07:41"
+  },
   {
    "date": "2026-12-06",
    "intro": "Главная тема суток — ускорение гонки ИИ вокруг инфраструктуры, безопасности и реальных рабочих сценариев: от криптографической тревоги и реакции крупных компаний до практических инструментов для аналитики, генерации и локального развертывания моделей. Параллельно заметен сдвиг от «впечатляющих демо» к прикладным системам, где важны контроль, стоимость и надёжность.",
@@ -2780,100 +2886,6 @@
    ],
    "generated_at": "2026-11-08T04:41:52.799051Z",
    "generated_label": "08.11.2026 07:41"
-  },
-  {
-   "date": "2026-11-07",
-   "intro": "За последние сутки в AI-новостях доминировали три темы: новые крупные модели и продукты, продолжающийся бум инфраструктуры для ИИ и заметное усиление фокуса на безопасности. На этом фоне особенно выделяются сделки и релизы от OpenAI, Thinking Machines и Meta, а также новости о рисках в агентных системах и дата-центрах.",
-   "stories": [
-    {
-     "title": "OpenAI поднялась до оценки $1,25 трлн",
-     "summary": "OpenAI, по сообщениям СМИ, привлекла ещё $11 млрд и теперь оценивается в $1,25 трлн. Это делает компанию одной из самых дорогих в мире на фоне продолжающегося роста капиталоёмкости рынка ИИ. Новость важна ещё и тем, что она совпала с сообщениями о том, что Anthropic приближается к IPO.",
-     "why": "Для аудитории ИИ это сигнал, что гонка за лидирующие модели и инфраструктуру всё сильнее превращается в гонку капитала. Оценка такого масштаба задаёт планку для инвесторов, конкурентов и рынка талантов.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-     "tag": "рынок",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
-      },
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value"
-      }
-     ]
-    },
-    {
-     "title": "Meta превратила Muse в конструктор персональных AI-пространств",
-     "summary": "Meta добавила в Muse новую функцию Spaces — способ создавать внутри приложения персонализированные «пространства» под конкретные задачи. По сути, это новый формат взаимодействия с агентом, который может собирать мини-опыт под расписание, покупки, игры или планирование. Meta подаёт это как более гибкий и прикладной способ работы с ИИ-помощником.",
-     "why": "Это показывает, куда движется потребительский ИИ: от чат-ботов к встроенным агентным сценариям. Такие функции быстро становятся новым стандартом интерфейса для массовых AI-продуктов.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/"
-      },
-      {
-       "name": "About Facebook",
-       "url": "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/"
-      }
-     ]
-    },
-    {
-     "title": "Google забирает проблемный AI-дата-центр Crusoe в Вайоминге",
-     "summary": "Crusoe продаёт проблемный проект дата-центра в Вайоминге Google. Сделка подчёркивает, насколько сложно и дорого строить гигантские вычислительные площадки под ИИ, даже для опытных игроков. На фоне этого вокруг дата-центров усиливаются споры о сети, стоимости энергии и локальных ограничениях.",
-     "why": "Инфраструктура стала главным бутылочным горлышком индустрии: модели растут, а мощности, земля и энергия — нет. Для рынка это признак того, что конкуренция всё чаще идёт не только в моделях, но и в доступе к физическим ресурсам.",
-     "source": "The Verge AI",
-     "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-     "tag": "дата-центры",
-     "extra": [
-      {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-11-06/openai-completes-11-billion-portion-of-funding-at-1-25-trillion-value"
-      },
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
-      }
-     ]
-    },
-    {
-     "title": "Thinking Machines показала Inkling 2 Small",
-     "summary": "Thinking Machines представила Inkling 2 Small — крупную MoE-модель с 594 млрд параметров и 17 млрд активных на токен. Компания заявляет, что модель сильна в vision, кодинге, агентных задачах и уже доступна через Tinker, а открытые веса обещаны позже. В подборке она сопровождается данными о заметном росте качества по сравнению с предыдущей версией.",
-     "why": "Это один из самых заметных релизов среди западных открывающихся моделей за последнее время. Он важен для всех, кто следит за конкурентоспособностью новых лабораторий и за тем, как быстро сужается разрыв между закрытыми и открытыми моделями.",
-     "source": "AI Digest",
-     "url": "https://ai-digest.ru/thinking-machines-predstavila-inkling-2-small-rezultaty-vyrosli-otkrytye-vesa-po/",
-     "tag": "модели",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/06/thinking-machines-debuts-inkling-2-small-amid-reported-5b-fundraising-push/"
-      },
-      {
-       "name": "Artificial Analysis",
-       "url": "https://artificialanalysis.ai/articles/thinking-machines-releases-inkling-2-small-highest-scoring-open-weights-model-outside-of-chinia-upon-weights-release-it"
-      }
-     ]
-    },
-    {
-     "title": "Сообщается о попытке Китая получить данные о Нвидиа через AI-менеджера",
-     "summary": "The Verge, ссылаясь на NYT, пишет, что китайская разведка якобы пыталась использовать AI-менеджера для сбора информации о Дженсене Хуане и американских AI-чипах. История выглядит как пересечение геополитики, полупроводников и ИИ-гонки между США и Китаем. Она подчёркивает, насколько чувствительными стали данные о передовых ускорителях и поставках чипов.",
-     "why": "Для индустрии ИИ это напоминание, что чипы и доступ к ним — стратегический актив наравне с моделями. Любая утечка в этой зоне может влиять на цепочки поставок, экспортные ограничения и распределение лидерства в ИИ.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-     "tag": "геополитика",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-07T05:07:23.865972Z",
-   "generated_label": "07.11.2026 08:07"
   }
  ]
 }
