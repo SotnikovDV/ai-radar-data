@@ -1,6 +1,112 @@
 {
- "updated": "2026-12-09T04:40:03.858932Z",
+ "updated": "2026-12-10T04:40:03.975527Z",
  "issues": [
+  {
+   "date": "2026-12-10",
+   "intro": "Главные темы дня — усиление safety-механик в потребительских ИИ-продуктах, новые инструменты для совместной работы с агентами и очередной виток проблем у крупных ИИ-инфраструктурных игроков. Параллельно продолжается быстрое развитие локальных моделей и инструментов для разработчиков, которые делают ИИ более практичным и автономным.",
+   "stories": [
+    {
+     "title": "OpenAI усилила защиту ChatGPT в диалогах с риском насилия",
+     "summary": "OpenAI и Moonshot представили новые меры защиты в ChatGPT для разговоров с признаками риска насилия. Система теперь может показывать предупреждения прямо в чате, завершать опасные диалоги и временно ограничивать доступ к аккаунту.",
+     "why": "Это важный сигнал для всей индустрии: safety становится не просто политикой, а встроенной продуктовой функцией. Для аудитории AI Radar это показатель того, как большие модели будут фильтровать рискованные сценарии без полной блокировки сервиса.",
+     "source": "OpenAI News",
+     "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      },
+      {
+       "name": "OpenAI News",
+       "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic открыла Explore для обмена артефактами Claude внутри команд",
+     "summary": "Anthropic запустила Explore — витрину артефактов Claude, где можно находить и переиспользовать работы коллег. Публичная версия доступна без логина, а для Team и Enterprise предусмотрены закрытые корпоративные пространства.",
+     "why": "Это ускоряет распространение agentic-workflow внутри компаний: готовые инструменты и шаблоны теперь проще переиспользовать, чем собирать с нуля. Для рынка это шаг к платформе, где ИИ-артефакты становятся частью корпоративной инфраструктуры.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+     "tag": "агенты",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+      },
+      {
+       "name": "ZDNET AI",
+       "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia предупредила о новых рисках для бизнеса в свежей отчётности",
+     "summary": "Nvidia в очередной отчётности раскрыла сразу несколько новых рисков для бизнеса, включая экспортный контроль, продажи в Китае и проблемы у neocloud-партнёров. Параллельно усилился внешний прессинг вокруг корпоративного управления и регуляторных расследований.",
+     "why": "Nvidia остаётся базовым поставщиком всей ИИ-экономики, поэтому её риски сразу отражаются на всей цепочке — от облаков до стартапов. Такие сигналы важны для понимания, где может замедлиться инфраструктурный бум ИИ.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+     "tag": "железо",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09"
+      },
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+      }
+     ]
+    },
+    {
+     "title": "Локальные LLM всё активнее переходят из экспериментов в рабочие сценарии",
+     "summary": "В русскоязычной подборке заметно выделяются практические кейсы локальных и прикладных моделей: от анализа данных с Qwen в Datasette до сравнения раннеров и квантов для Qwen4 35B. Авторы показывают, что даже на потребительском железе можно запускать большие модели и использовать их как субагентов или офлайн-инструменты.",
+     "why": "Это показывает, что ИИ становится дешевле и доступнее не только в облаке, но и на локальных машинах. Для разработчиков и энтузиастов это прямой маркер того, как быстро растёт практическая экосистема вокруг open-source и квантованных моделей.",
+     "source": "Хабр: ИИ",
+     "url": "https://habr.com/ru/articles/1118182/?utm_campaign=1118182&utm_source=habrahabr&utm_medium=rss",
+     "tag": "модели",
+     "extra": [
+      {
+       "name": "Хабр: ИИ",
+       "url": "https://habr.com/ru/articles/1118182/?utm_campaign=1118182&utm_source=habrahabr&utm_medium=rss"
+      },
+      {
+       "name": "Хабр: Машинное обучение",
+       "url": "https://habr.com/ru/articles/1118154/?utm_campaign=1118154&utm_source=habrahabr&utm_medium=rss"
+      },
+      {
+       "name": "Simon Willison",
+       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+      }
+     ]
+    },
+    {
+     "title": "На фоне роста ИИ-агентов появились новые компании для их проверки и верификации",
+     "summary": "Бывший product chief из X запустил Foil — стартап, который должен помогать отличать «хороших» ботов от вредоносных и ловить мошенническое поведение ИИ-агентов. Тема trust infrastructure всё чаще возникает по мере того, как агенты начинают участвовать в цифровых транзакциях и коммуникациях.",
+     "why": "Это отражает следующий этап рынка: после создания агентов возникает спрос на инфраструктуру доверия, идентификации и антифрода. Для аудитории AI Radar это один из самых важных сдвигов — ИИ теперь требует не только ускорения, но и контроля.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+      },
+      {
+       "name": "AI Digest",
+       "url": "https://ai-digest.ru/nikita-bir-predstavil-foil-startap-dlya-vyyavleniya-moshennichestva-ii-agentov/"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-10T04:52:33.112467Z",
+   "generated_label": "10.12.2026 07:52"
+  },
   {
    "date": "2026-12-09",
    "intro": "Главная тема суток — ускорение продуктовых ИИ-фич и одновременное ужесточение рамок безопасности: крупные игроки двигают генерацию изображений, агентные сценарии и корпоративную автоматизацию, а параллельно усиливают ограничения на опасные применения моделей. На фоне этого заметны и инженерные тренды — стандартизация агентных пайплайнов, локальный ИИ на устройствах и спрос на более управляемые инструменты для разработчиков.",
@@ -2832,104 +2938,6 @@
    ],
    "generated_at": "2026-11-11T04:43:25.935986Z",
    "generated_label": "11.11.2026 07:43"
-  },
-  {
-   "date": "2026-11-10",
-   "intro": "Главная тема дня — новый рывок в фронтирных моделях Anthropic и их практическом применении: от ускорения кодинга и агентных сценариев до робототехники и научных задач. На этом фоне выделяются и более прикладные истории про агентные пайплайны, стоимость AI-разработки и эксперименты с «чувствами» для кодовых ассистентов.",
-   "stories": [
-    {
-     "title": "Anthropic выпустила Claude Fable 5.2 и Mythos 5.2",
-     "summary": "Anthropic представила Claude Fable 5.2 и Claude Mythos 5.2 — новые версии моделей для сложных технических задач. Компания заявляет об улучшениях в программировании, рассуждениях и работе с визуальной информацией, а в ранних тестах модель помогла с открытыми задачами по физике чёрных дыр и формализацией теоремы Ферма.",
-     "why": "Это один из самых заметных релизов дня: Anthropic усиливает конкуренцию на фронтире ИИ и поднимает планку для кода, науки и агентных сценариев. Для аудитории AI Radar это важный сигнал о том, куда движется рынок сильных универсальных моделей.",
-     "source": "Хабр: Машинное обучение",
-     "url": "https://habr.com/ru/companies/bothub/articles/1105698/?utm_campaign=1105698&utm_source=habrahabr&utm_medium=rss",
-     "tag": "модели",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/"
-      },
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic ускоряет подготовку к IPO",
-     "summary": "Anthropic, по данным Wall Street Journal, может на этой неделе определить диапазон оценки компании перед возможным IPO. На фоне этих сообщений рынок также обсуждает более ранние планы компании по выходу на биржу и растущий интерес инвесторов к сектору ИИ.",
-     "why": "Публичный листинг Anthropic может стать одним из главных событий на рынке ИИ в ближайшие месяцы. Это влияет и на оценки других AI-компаний, и на ожидания по капиталу, инфраструктуре и гонке за вычисления.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
-     "tag": "рынок",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1030328/what-could-China-get-from-Jensen-Huang"
-      },
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/"
-      }
-     ]
-    },
-    {
-     "title": "Claude Code получил «слух» и нашёл источник загадочного писка",
-     "summary": "Simon Willison рассказал, как с помощью Claude Code собрал систему Beep Locator: Python-сервер и браузерные страницы превратили несколько устройств в сеть микрофонов для поиска источника звука. Система смогла определить место пищащего датчика угарного газа примерно с точностью до 40 см, а сам подход опирался на акустическую локализацию и динамическую подгрузку кода на слушатели.",
-     "why": "Это сильный пример того, как агентные системы выходят за рамки текста и начинают взаимодействовать с физическим миром через датчики и браузерные устройства. Для разработчиков это практический кейс про мультимодальность, оркестрацию устройств и автономное улучшение инструментов.",
-     "source": "Хабр: ИИ",
-     "url": "https://habr.com/ru/articles/1105742/?utm_campaign=1105742&utm_source=habrahabr&utm_medium=rss",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "Simon Willison",
-       "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/"
-      },
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1105742/?utm_campaign=1105742&utm_source=habrahabr&utm_medium=rss"
-      }
-     ]
-    },
-    {
-     "title": "Стоимость AI-разработки сайта сильно зависит от фреймворка",
-     "summary": "Нолан Лоусон сравнил стоимость и время, которые нейросети тратят на разработку одного веб-приложения на разных JavaScript-фреймворках. В тесте самым дорогим оказался Angular, а самым дешёвым — связка Hono и htmx; медианная разница в стоимости составила почти двукратный размер.",
-     "why": "Материал полезен тем, кто оценивает экономику внедрения ИИ в разработку: стек напрямую влияет на бюджет, скорость и стабильность результата. Это ещё один аргумент в пользу того, что «вайбкодинг» не одинаково эффективен на всех технологических основах.",
-     "source": "Хабр: Машинное обучение",
-     "url": "https://habr.com/ru/articles/1105740/?utm_campaign=1105740&utm_source=habrahabr&utm_medium=rss",
-     "tag": "разработка",
-     "extra": [
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1105712/?utm_campaign=1105712&utm_source=habrahabr&utm_medium=rss"
-      },
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1105702/?utm_campaign=1105702&utm_source=habrahabr&utm_medium=rss"
-      }
-     ]
-    },
-    {
-     "title": "Скандал вокруг Nvidia расширяется и бьёт по AI-рынку",
-     "summary": "Вокруг состояния Nvidia и её CEO Дженсена Хуанга продолжается крупный кризис: обсуждаются расследование совета директоров, претензии к его связям с предполагаемой китайской шпионкой и возможные юридические риски для компании. На фоне этого сообщения о его отменённых выступлениях и падении акций добавляют истории системный вес.",
-     "why": "Nvidia остаётся ключевым поставщиком инфраструктуры для ИИ, поэтому любой корпоративный кризис быстро отражается на всей индустрии. Для аудитории это важный индикатор не только рыночных рисков, но и геополитической уязвимости AI-цепочки поставок.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/09/the-race-is-on-to-sue-nvidia/",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1105608/?utm_campaign=1105608&utm_source=habrahabr&utm_medium=rss"
-      },
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1105662/?utm_campaign=1105662&utm_source=habrahabr&utm_medium=rss"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-10T04:42:59.505709Z",
-   "generated_label": "10.11.2026 07:42"
   }
  ]
 }
