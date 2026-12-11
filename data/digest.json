@@ -1,6 +1,108 @@
 {
- "updated": "2026-12-10T04:40:03.975527Z",
+ "updated": "2026-12-11T04:40:04.151158Z",
  "issues": [
+  {
+   "date": "2026-12-11",
+   "intro": "Главные темы дня — ускорение практических ИИ-продуктов, рост агентных сценариев и ужесточение контроля над инфраструктурой и распространением моделей. На фоне релизов от Anthropic, Google и Microsoft заметны сразу три тренда: ИИ все глубже встраивается в рабочие процессы, становится заметно полезнее для аудио и коммуникаций и одновременно вызывает больше регуляторного внимания.",
+   "stories": [
+    {
+     "title": "Google встроила в Gemini новые модели распознавания речи",
+     "summary": "Google представила две новые модели распознавания речи — Gemini Transcribe 1 и Gemini Transcribe Live 1 — и встроила их прямо в приложение Gemini. По данным Google, они точнее распознают длинные аудиозаписи и потоковую речь, поддерживают собственный словарь и работают для 90+ языков. Модели уже доступны через Gemini API и Google AI Studio, а также постепенно внедряются в продукты Google.",
+     "why": "Это заметный шаг к тому, чтобы speech-to-text стал базовой функцией повседневных ИИ-продуктов. Для рынка это сигнал: качество и интеграция аудио-моделей становятся одним из ключевых фронтов конкуренции.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "tag": "модели",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      },
+      {
+       "name": "Google AI Blog",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      {
+       "name": "Google DeepMind",
+       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      }
+     ]
+    },
+    {
+     "title": "Nvidia меняет модель поставок из-за риска перепродажи AI-чипов",
+     "summary": "Jensen Huang заявил, что Nvidia будет сохранять право собственности на часть AI-систем, которые поставляет региональным облачным провайдерам. Это подано как мера против утечек и перепродажи чипов, на фоне обсуждений в Конгрессе США и ужесточения контроля за маршрутом поставок. Параллельно обсуждаются закрытые показания Хуанга и возможные последствия для бизнеса Nvidia.",
+     "why": "Это один из самых важных сигналов о том, как геополитика влияет на индустрию ИИ на уровне инфраструктуры. Решение Nvidia может изменить то, как поставляются и контролируются мощные AI-системы во всем мире.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+     "tag": "чипы",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      },
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      },
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmaker-s-business-model/"
+      }
+     ]
+    },
+    {
+     "title": "Инженер Google публично уволился из-за темпов развития ИИ",
+     "summary": "Инженер Google Джефф Клингнер публично ушел из компании после 14 лет работы, объяснив решение несогласием с «безрассудным темпом развития ИИ» и изменением позиции компании по теме AI weapons. Это редкий публичный протест внутри крупной ИИ-команды, который сразу привлек внимание отрасли. На фоне релизов и гонки моделей история поднимает вопрос о границах допустимого ускорения разработки.",
+     "why": "Такие истории показывают, что внутри крупных лабораторий растет напряжение вокруг безопасности и ответственности. Для аудитории ИИ это важный индикатор: спор идет уже не только о продукте, но и о допустимых правилах игры.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+      }
+     ]
+    },
+    {
+     "title": "ИИ-ассистенты все глубже встраиваются в устройства и браузер",
+     "summary": "Apple обновила HomeView Software Version 27.3, и теперь пользователи могут общаться с внешними ИИ-ассистентами вроде ChatGPT, Gemini и Claude прямо на устройстве. Вместе с этим Google объявила, что Gemini в Chrome умеет автоматически применять сохраненные AI skills. Оба анонса показывают, что ИИ все активнее становится слоем интерфейса, а не отдельным приложением.",
+     "why": "Это ускоряет переход от чат-ботов к «встроенному» ИИ, который работает внутри привычных интерфейсов. Для рынка это означает борьбу не только за модель, но и за точку входа к пользователю.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+     "tag": "агенты",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
+      },
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+      }
+     ]
+    },
+    {
+     "title": "Microsoft показала пакет работ на NeurIPS 2026",
+     "summary": "Microsoft рассказала о семи работах, отобранных для oral presentation на NeurIPS 2026, и обозначила направления своей исследовательской повестки: frontier-возможности, фундаментальные методы, эффективность и прикладной эффект. Публикация подчеркивает, что компания продолжает вкладываться в исследования почти по всем ключевым областям ИИ. На фоне анонсов от других лабораторий это укрепляет картину высокой конкуренции на уровне научного лидерства.",
+     "why": "NeurIPS остается одной из главных площадок, где определяется траектория развития ИИ на следующий год и дальше. Для профессиональной аудитории важно видеть, какие направления считаются наиболее перспективными у крупных игроков.",
+     "source": "Microsoft Research",
+     "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+     "tag": "исследования",
+     "extra": [
+      {
+       "name": "Microsoft Research",
+       "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+      },
+      {
+       "name": "Google AI Blog",
+       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-11T05:04:05.576380Z",
+   "generated_label": "11.12.2026 08:04"
+  },
   {
    "date": "2026-12-10",
    "intro": "Главные темы дня — усиление safety-механик в потребительских ИИ-продуктах, новые инструменты для совместной работы с агентами и очередной виток проблем у крупных ИИ-инфраструктурных игроков. Параллельно продолжается быстрое развитие локальных моделей и инструментов для разработчиков, которые делают ИИ более практичным и автономным.",
@@ -2852,92 +2954,6 @@
    ],
    "generated_at": "2026-11-12T05:14:37.479119Z",
    "generated_label": "12.11.2026 08:14"
-  },
-  {
-   "date": "2026-11-11",
-   "intro": "За последние сутки в ИИ-новостях доминировали три темы: выход Gemini 4 Carbon, агрессивное расширение Claude в рабочие сценарии и усиление инструментов Microsoft для игровых и ПК-устройств. Параллельно рынок продолжает смещаться в сторону enterprise-функций, специализированного железа и вопросов безопасности ИИ-агентов.",
-   "stories": [
-    {
-     "title": "Google выпустила Gemini 4 Carbon для разработчиков и бизнеса",
-     "summary": "Google официально выпустила Gemini 4 Carbon и сделала модель доступной разработчикам, компаниям, ученым и обычным пользователям. Запуск сопровождается доступом через Gemini API, AI Studio и бизнес-инструменты Google, а также стартовой ценой $2 за миллион входных токенов и $10 за миллион выходных токенов.",
-     "why": "Это один из самых заметных релизов дня: новая фронтирная модель сразу входит в экосистему продуктов Google и влияет на рынок API, enterprise-использования и конкуренцию с другими вендорами. Для аудитории ИИ это важный ориентир по качеству, цене и доступности моделей.",
-     "source": "Google DeepMind",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-     "tag": "модели",
-     "extra": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic встраивает Claude в встречи и офисные процессы",
-     "summary": "Anthropic представила Claude Meetings — функцию, которая позволяет подключать Claude к видеозвонкам и поручать ему работу прямо по ходу обсуждения. Вместе с ней компания показала новые рабочие инструменты вроде Whiteboards, Sheets и Data, а также интерактивные коннекторы к сторонним сервисам.",
-     "why": "Это сильный сигнал, что ИИ-помощники переходят от чата к полноценной работе внутри рабочих процессов. Для рынка важно, что конкуренция теперь идет не только за качество модели, но и за то, кто лучше встроится в ежедневные задачи команд.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "Reuters",
-       "url": "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_KCN3WL2ET?channel=frL012"
-      },
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/11/10/anthropic-launches-meetings-whiteboards-sheets-data-ahead-of-ipo/"
-      }
-     ]
-    },
-    {
-     "title": "Microsoft запустила Auto SR для Xbox Ally X и Copilot+ PC",
-     "summary": "Microsoft вывела Automatic Super Resolution из превью и начала официально распространять ее на ROG Xbox Ally X, Xbox Ally X20 и некоторые ПК Copilot+ на базе AMD Ryzen. Технология теперь работает в портативном режиме на батарее, поддерживает игры в 1080p, Auto HDR и новый Performance Mode до 120 FPS.",
-     "why": "Это важное событие на стыке ИИ и пользовательского железа: ИИ-апскейл становится массовой функцией для игровых устройств и ноутбуков. Для аудитории ИИ это показатель того, как модельные технологии превращаются в потребительские возможности и драйверы для платформенного бизнеса.",
-     "source": "Microsoft DirectX Blog",
-     "url": "https://devblogs.microsoft.com/directx/autosr-performance-mode/",
-     "tag": "железо",
-     "extra": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/tech/1031446/microsoft-automatic-super-resolution-auto-sr-upscaling"
-      }
-     ]
-    },
-    {
-     "title": "У Grok Build нашли масштабную утечку конфиденциальных данных",
-     "summary": "Исследователь обнаружил, что около 35 000 приложений Grok Build были доступны посторонним, из-за чего могла утекать конфиденциальная информация, включая данные, связанные с SpaceX. Инцидент еще раз показывает, что агентные и coding-платформы могут ошибаться не только в ответах, но и в базовой защите данных.",
-     "why": "Для всех, кто строит агентные продукты, это напоминание о цене ошибок в настройках доступа и хранении данных. Спрос на ИИ-агентов растет, но вместе с ним растут и риски утечек, которые могут затронуть пользователей и компании.",
-     "source": "Ars Technica AI",
-     "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "Ars Technica",
-       "url": "https://arstechnica.com/security/2026/11/grok-build-coding-agent-leaks-oodles-of-confidential-info-some-belonging-to-spacexsi/"
-      },
-      {
-       "name": "Microsoft Research",
-       "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
-      }
-     ]
-    },
-    {
-     "title": "Oura купит AI-медстартап Counsel Health за $625 млн",
-     "summary": "Oura объявила о покупке стартапа Counsel Health за $625 млн после того, как ранее добавила его ИИ-чатбот в свое приложение. Сделка укрепляет курс Oura на превращение носимого устройства в полноценную платформу цифрового здоровья с ИИ-консультированием.",
-     "why": "Это показывает, как ИИ все глубже встраивается в consumer health и персональную медицину. Для рынка важно, что ценность теперь создается не только в модели, но и в данных, доверии и сценариях ежедневного использования.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/gadgets/1031284/oura-counsel-health-acquisition",
-     "tag": "здоровье",
-     "extra": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-11T04:43:25.935986Z",
-   "generated_label": "11.11.2026 07:43"
   }
  ]
 }
