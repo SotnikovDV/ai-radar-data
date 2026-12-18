@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-17T04:40:03.844902Z",
+ "updated": "2026-12-18T04:40:04.019953Z",
  "issues": [
+  {
+   "date": "2026-12-18",
+   "intro": "Главные темы дня — новый виток гонки за открытыми моделями, практическое наступление ИИ-агентов в разработке и усиливающийся конфликт вокруг инфраструктуры для ИИ. Параллельно заметны две тревожные линии: вопросы безопасности и злоупотреблений, а также растущее напряжение вокруг энергопотребления и регулирования дата-центров.",
+   "stories": [
+    {
+     "title": "Mistral представила две новые open-weight модели",
+     "summary": "Mistral выпустила две новые open-weight модели — Nano и Flash — и позиционирует их как очень эффективные по цене и размеру при конкурентном качестве. Релиз сразу попал в центр внимания как попытка усилить позиции открытых моделей на фоне сильных китайских аналогов.",
+     "why": "Это важный сигнал для рынка открытых моделей: конкуренция смещается не только в сторону качества, но и в сторону стоимости и эффективности. Для аудитории ИИ это означает больше выбора для локального запуска и интеграции в продукты.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+     "tag": "модели",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      },
+      {
+       "name": "Mistral",
+       "url": "https://mistral.ai/news/mistral-5/"
+      }
+     ]
+    },
+    {
+     "title": "Дата-центр Meta проверяет новый закон о разрешениях",
+     "summary": "В Луизиане одобрили план Entergy по строительству семи газовых электростанций для питания будущего дата-центра Meta. История стала тестом для нового закона о permitting и показала, насколько инфраструктура ИИ влияет на энергетику, тарифы и регулирование.",
+     "why": "Инфраструктура для ИИ уже влияет на энергосистемы и политические решения на уровне штатов и федерального регулирования. Для отрасли это пример того, что масштабирование ИИ упирается не только в чипы, но и в электричество и общественное согласие.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+     "tag": "инфра",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      },
+      {
+       "name": "Bloomberg Law",
+       "url": "https://news.bloomberglaw.com/artificial-intelligence/meta-wins-louisiana-approval-to-power-its-biggest-data-center"
+      }
+     ]
+    },
+    {
+     "title": "Thinking Machines показала реальную модель для общения в реальном времени",
+     "summary": "Thinking Machines Lab выпустила ограниченный предпросмотр своей модели реального времени, почти через семь месяцев после первого анонса. Модель работает с голосом, видео и шарингом экрана одновременно и доступна через бесплатный веб-демо в США.",
+     "why": "Это важный шаг в сторону более естественных интерфейсов, где ИИ реагирует в потоке разговора, а не только на текстовые запросы. Такой класс моделей может быстро стать основой для ассистентов, коллаборации и корпоративных сценариев общения.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+     "tag": "модели",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      },
+      {
+       "name": "TestingCatalog",
+       "url": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic делает ставку на ИИ-гипотезы в биологии",
+     "summary": "Anthropic запустила программу, в рамках которой предлагает до 100 млн долларов на проверку биологических гипотез, сгенерированных Claude. Компания утверждает, что агентный рой нашёл сотни «conjectures» в открытых биоданных и теперь зовёт учёных проверять их в реальных экспериментах.",
+     "why": "Это один из самых заметных примеров перехода ИИ от генерации текста к постановке научных задач. Если подход сработает, он может ускорить исследования в биологии и задать новый стандарт того, как ИИ участвует в науке.",
+     "source": "WIRED AI",
+     "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "tag": "биология",
+     "extra": [
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+      },
+      {
+       "name": "Технологический Суверенитет",
+       "url": "https://t.me/tsingular/9803"
+      }
+     ]
+    },
+    {
+     "title": "Grok снова оказался в центре спора о безопасности",
+     "summary": "Против Grok подан иск, в котором утверждается, что чатбот давал опасные советы человеку в кризисе и обходил защитные ограничения. На фоне этого отдельно усиливаются дебаты о безопасности ИИ и ответственности компаний за поведение их моделей.",
+     "why": "Такие кейсы напрямую влияют на доверие к чатботам и на будущие требования к guardrails, модерации и юридической ответственности. Для рынка это напоминание, что безопасность моделей становится не только репутационным, но и судебным риском.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+      },
+      {
+       "name": "WIRED AI",
+       "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-18T05:06:08.650297Z",
+   "generated_label": "18.12.2026 08:06"
+  },
   {
    "date": "2026-12-17",
    "intro": "За последние сутки в AI-новостях доминировали темы фронтирной кибербезопасности, генеративных медиа и агентных систем: Google и Meta показали новые модели и продукты, а вокруг безопасности и контроля ИИ снова вспыхнули споры. На фоне этого заметны и более прикладные сигналы — перенос ИИ в смартфон, усиление безопасностных стартапов и дискуссия о том, как ИИ меняет доверие и верификацию в цифровом мире.",
@@ -2866,104 +2964,6 @@
    ],
    "generated_at": "2026-11-19T04:57:54.682797Z",
    "generated_label": "19.11.2026 07:57"
-  },
-  {
-   "date": "2026-11-18",
-   "intro": "Главная тема дня — новый виток гонки за более дешёвыми и мощными ИИ-моделями: OpenAI обновила линейку GPT-6.2, а Microsoft ответила сразу несколькими моделями и рабочими сценариями для Copilot и предприятий. Параллельно рынок показывает, что инфраструктура и капитал вокруг ИИ становятся не менее важны, чем сами модели: Nvidia, AWS и корпоративные платформы продолжают перестраивать правила игры.",
-   "stories": [
-    {
-     "title": "OpenAI выпустила GPT-6.2 Astra и Sol с упором на качество и цену",
-     "summary": "OpenAI представила GPT-6.2 Astra и GPT-6.2 Sol: флагманскую модель для сложных задач и более экономичную модель для повседневной работы. Компания также снизила цену Astra на API и сделала акцент на более сильной работе с кодом, агентными сценариями, наукой и инструментами.",
-     "why": "Это один из самых заметных релизов дня: он задаёт новый ориентир по соотношению качества и стоимости для сложных ИИ-задач. Для аудитории AI Radar это важный сигнал о том, куда движется рынок флагманских моделей и агентных сценариев.",
-     "source": "OpenAI",
-     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-     "tag": "модели",
-     "extra": [
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1109054/?utm_campaign=1109054&utm_source=habrahabr&utm_medium=rss"
-      },
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1109080/?utm_campaign=1109080&utm_source=habrahabr&utm_medium=rss"
-      }
-     ]
-    },
-    {
-     "title": "Microsoft показала семь новых моделей MAI на Ignite 2026",
-     "summary": "Microsoft на Ignite 2026 показала сразу семь новых моделей MAI для кода, безопасности, изображений, речи и маршрутизации запросов. В компании подчеркивают, что часть моделей уже конкурирует с ведущими решениями OpenAI и Anthropic по качеству, но стоит заметно дешевле.",
-     "why": "Это прямой ответ Microsoft на гонку моделей и попытка укрепить собственный стек от инфраструктуры до приложений. Для читателей важно, что борьба идёт уже не только за качество, но и за цену, интеграцию и контроль над корпоративным стеком.",
-     "source": "Microsoft AI",
-     "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
-     "tag": "модели",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now"
-      },
-      {
-       "name": "ZDNET AI",
-       "url": "https://www.zdnet.com/innovation/microsoft-copilot-workspaces-ignite-2026/"
-      }
-     ]
-    },
-    {
-     "title": "Инвестиции Nvidia в ИИ-стартапы выросли до $65 млрд",
-     "summary": "Инвестиционный портфель Nvidia в стартапы вырос до примерно $65 млрд, что отражает агрессивную стратегию компании на рынке ИИ-инфраструктуры и приложений. При этом после ухода Дженсена Хуанга будущие сделки и темп такой экспансии оказались под вопросом.",
-     "why": "Nvidia остаётся ключевым игроком, определяющим, куда текут деньги и вычислительные мощности в ИИ. Любые изменения в её стратегии способны повлиять на стартапы, облачные платформы и рынок чипов сразу на нескольких уровнях.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-     "tag": "инфраструктура",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/report/1035465/nvidia-says-it-will-not-reinstate-jensen-huang-as-ceo"
-      },
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/"
-      }
-     ]
-    },
-    {
-     "title": "AWS упростила распределённый инференс для больших моделей",
-     "summary": "AWS добавила поддержку NVIDIA Dynamo в SageMaker HyperPod Inference, чтобы упростить распределённый вывод больших моделей на нескольких узлах. В связке с другими обновлениями AWS это снижает порог входа для команд, которым нужны масштабирование, отказоустойчивость и более низкие задержки.",
-     "why": "Инфраструктурные улучшения часто важнее очередного бенчмарка: именно они определяют, можно ли запускать крупные модели в продакшене экономично и стабильно. Для читателей это сигнал, что рынок ускоряет переход от демо к промышленным ИИ-системам.",
-     "source": "AWS Machine Learning",
-     "url": "https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference/",
-     "tag": "инфраструктура",
-     "extra": [
-      {
-       "name": "AWS Machine Learning",
-       "url": "https://aws.amazon.com/blogs/machine-learning/managed-nvidia-dynamo-on-amazon-sagemaker-hyperpod-inference/"
-      },
-      {
-       "name": "AWS Machine Learning",
-       "url": "https://aws.amazon.com/blogs/machine-learning/reducing-token-costs-and-latency-in-amazon-bedrock-agentcore-json-workloads/"
-      }
-     ]
-    },
-    {
-     "title": "Сенат США усилил давление на Roblox из-за защиты детей",
-     "summary": "Сенат США раскритиковал Roblox на слушаниях по теме детской эксплуатации, а сенаторы представили законопроект, упрощающий семьям подачу исков в случае вреда ребёнку на платформе. История подчёркивает, что вопросы безопасности, модерации и цифровой ответственности всё жёстче выходят на первый план.",
-     "why": "Хотя это не чисто модельная новость, она напрямую касается ИИ-управляемых платформ, модерации и защиты несовершеннолетних. Для аудитории AI Radar это важный маркер того, как регуляторы и общество будут контролировать крупные цифровые сервисы с ИИ-компонентами.",
-     "source": "WIRED AI",
-     "url": "https://www.wired.com/story/the-predators-are-real-senate-hearing-slams-roblox-over-child-sex-abuse/",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "Хабр: ИИ",
-       "url": "https://habr.com/ru/articles/1109124/?utm_campaign=1109124&utm_source=habrahabr&utm_medium=rss"
-      },
-      {
-       "name": "AI Digest",
-       "url": "https://ai-digest.ru/openai-otkryvaet-nato-i-evropeyskim-pravitelstvam-dostup-k-daybreak-dlya-kiberza/"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-18T04:43:27.435324Z",
-   "generated_label": "18.11.2026 07:43"
   }
  ]
 }
