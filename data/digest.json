@@ -1,6 +1,112 @@
 {
- "updated": "2026-12-18T04:40:04.019953Z",
+ "updated": "2026-12-19T04:40:04.392262Z",
  "issues": [
+  {
+   "date": "2026-12-19",
+   "intro": "Главные темы суток — выход новых моделей и инструментов для агентов, усиление споров вокруг безопасности и регулирования ИИ, а также заметный сдвиг к более практичным сценариям: голосовое управление, локальный инференс и многoагентные пайплайны. Отдельно выделяются новости про Gemini Helium, обновления ChatGPT и решение американских регуляторов по «reverse acquihires».",
+   "stories": [
+    {
+     "title": "Google выпустила Gemini Helium для быстрых и дешёвых задач",
+     "summary": "Google представила Gemini Helium — более быструю и экономичную модель для повседневных задач, длинного контекста и агентных сценариев. В подборке она описывается как заметный шаг вперёд по эффективности: при сопоставимых результатах модель требует меньше токенов и лучше справляется с длинным контекстом.",
+     "why": "Для аудитории ИИ это важный сигнал о том, что рынок смещается от «максимально умных» моделей к более экономичным и массовым. Такие релизы влияют на стоимость разработки, инфраструктуру и выбор модели для продакшена.",
+     "source": "Хабр: ИИ",
+     "url": "https://habr.com/ru/companies/bothub/articles/1122206/?utm_campaign=1122206&utm_source=habrahabr&utm_medium=rss",
+     "tag": "модели",
+     "extra": [
+      {
+       "name": "Хабр: ИИ",
+       "url": "https://habr.com/ru/articles/1122090/?utm_campaign=1122090&utm_source=habrahabr&utm_medium=rss"
+      },
+      {
+       "name": "Технологический Суверенитет",
+       "url": "https://t.me/tsingular/9816"
+      },
+      {
+       "name": "Data Secrets",
+       "url": "https://t.me/data_secrets/10576"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI добавила в ChatGPT живой видеочат",
+     "summary": "OpenAI добавила в ChatGPT живой видеочат: теперь пользователь может показывать модели окружающее через камеру смартфона и получать ответы по тому, что ИИ видит. Это делает голосовой режим заметно более полезным для бытовых и рабочих сценариев, где важен визуальный контекст.",
+     "why": "Это укрепляет тренд на мультимодальных помощников, которые работают не только в тексте, но и в реальном времени с видео и камерой. Для продуктов и разработчиков это означает новую волну интерфейсов, где ИИ становится «глазами и голосом» пользователя.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+     "tag": "агенты",
+     "extra": [
+      {
+       "name": "VC: ИИ",
+       "url": "https://vc.ru/id16565/3333936-openai-gpt-live-1-2-golosovoy-chatgpt-s-video?from=rss"
+      },
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      }
+     ]
+    },
+    {
+     "title": "Голосовой ChatGPT Skydive добрался до Windows",
+     "summary": "OpenAI выпустила режим голосового управления Skydive для Windows-версии ChatGPT после недавнего запуска на macOS. Компания также временно расширила доступ к функции на более дешёвые тарифы, что делает её доступнее для широкой аудитории.",
+     "why": "Это важный шаг в борьбе за главный интерфейс к ИИ: не чат, а полноценное управление компьютером голосом. Массовое распространение таких функций ускоряет переход от «вопрос-ответ» к ИИ как операционной системе для задач пользователя.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "tag": "интерфейсы",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      },
+      {
+       "name": "VC: ИИ",
+       "url": "https://vc.ru/id16565/3333936-openai-gpt-live-1-2-golosovoy-chatgpt-s-video?from=rss"
+      }
+     ]
+    },
+    {
+     "title": "Anthropic призывает замедлить ИИ, а рынок — ускориться",
+     "summary": "Wall Street делает ставку на быстрый рост Anthropic, несмотря на то что сама компания, исследователи безопасности и законодатели призывают притормозить темпы развития всё более мощных моделей. Материал подчёркивает разрыв между коммерческим давлением рынка и усилиями по ограничению рисков.",
+     "why": "Это один из ключевых конфликтов в индустрии: безопасность против капитализации. Для читателей это сигнал, что регуляторные и корпоративные решения всё чаще будут определять темп гонки ИИ не меньше, чем сами модели.",
+     "source": "TechCrunch AI",
+     "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "TechCrunch AI",
+       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      },
+      {
+       "name": "Google AI Blog",
+       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      }
+     ]
+    },
+    {
+     "title": "FTC и DOJ усилили контроль над reverse acquihire-сделками",
+     "summary": "FTC и DOJ заявили, что сделки формата reverse acquihire, когда компания покупает не только технологии, но и команду стартапа, должны проходить антимонопольную проверку. В ИИ-рынке такие сделки стали особенно распространёнными, поэтому новое разъяснение может изменить практику поглощений.",
+     "why": "Это напрямую влияет на M&A-стратегии ИИ-компаний, стартапов и крупных платформ. Для отрасли это означает больше юридических рисков и меньше возможности обходить антимонопольные процедуры через «покупку команды».",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "tag": "регулирование",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      },
+      {
+       "name": "Techmeme",
+       "url": "https://www.techmeme.com/?from=cbinsights"
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://www.unite.ai/"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-19T05:12:05.989122Z",
+   "generated_label": "19.12.2026 08:12"
+  },
   {
    "date": "2026-12-18",
    "intro": "Главные темы дня — новый виток гонки за открытыми моделями, практическое наступление ИИ-агентов в разработке и усиливающийся конфликт вокруг инфраструктуры для ИИ. Параллельно заметны две тревожные линии: вопросы безопасности и злоупотреблений, а также растущее напряжение вокруг энергопотребления и регулирования дата-центров.",
@@ -2858,112 +2964,6 @@
    ],
    "generated_at": "2026-11-20T05:01:32.352479Z",
    "generated_label": "20.11.2026 08:01"
-  },
-  {
-   "date": "2026-11-19",
-   "intro": "Главные темы дня — новый релиз Google Gemini 4 Neon и его выход в продукты Google, резкий инфоповод вокруг IPO Anthropic, а также продолжающееся переосмысление того, как ИИ меняет инфраструктуру, кибербезопасность и экономику крупных технологических компаний. Отдельно выделяются новости о Microsoft, где ИИ уже влияет и на организацию труда, и на представления о защите критически важных систем.",
-   "stories": [
-    {
-     "title": "Google запустила Gemini 4 Neon для сложных задач и агентных сценариев",
-     "summary": "Google представила Gemini 4 Neon — новую модель, рассчитанную на сложные кодовые, аналитические и knowledge-work сценарии. Модель получила контекстное окно на 1 млн токенов, режимы thinking и поддержку работы в Gemini API, Google AI Studio и приложениях Google для Pro и Ultra-подписчиков.",
-     "why": "Это один из самых заметных релизов дня: Google усиливает конкуренцию на рынке frontier-моделей и одновременно встраивает их в массовые продукты. Для аудитории ИИ-рынка важны и производительность Neon, и то, как быстро она становится доступной в экосистеме Google.",
-     "source": "Google DeepMind",
-     "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "tag": "модели",
-     "extra": [
-      {
-       "name": "Google DeepMind",
-       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-      },
-      {
-       "name": "Google AI Blog",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?ref=aibriefs.news"
-      },
-      {
-       "name": "Google AI Studio",
-       "url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic идет на рекордное IPO с ценой $83 за акцию",
-     "summary": "Anthropic, по сообщениям, оценила IPO в 83 доллара за акцию, что выше ожиданий рынка. Сделка может вывести компанию на оценку около 1,5 трлн долларов и стать крупнейшим выходом на биржу в истории.",
-     "why": "Это важный сигнал для всего ИИ-рынка: капитализация frontier-лабораторий продолжает расти, несмотря на шум вокруг регулирования и конкуренции. Для инвесторов и наблюдателей это ориентир того, насколько высоко рынок оценивает коммерческий потенциал генеративного ИИ.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-     "tag": "бизнес",
-     "extra": [
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/legal/transactional/anthropic-prices-blockbuster-ipo-83-share-source-says-2026-11-18/"
-      },
-      {
-       "name": "AP News",
-       "url": "https://apnews.com/article/anthropic-ipo-pricing-70b660ddf900d90bbf484ecdf1fb441c"
-      },
-      {
-       "name": "CNBC",
-       "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html?_hsenc=p2ANqtz-_KcFP6p83TgX9cRY47aMbGUk9h-XiQHhIKwqjdsuvkgOxaEejstjdzcmFYo6NvznKFPv4M"
-      }
-     ]
-    },
-    {
-     "title": "Microsoft перестраивает штат под влияние ИИ",
-     "summary": "Сатья Наделла объяснил, что предложение выкупа для 60 тысяч сотрудников было связано с тем, как ИИ меняет структуру работы внутри Microsoft. По его словам, компания адаптируется к новой реальности, где ИИ влияет не только на продукты, но и на организацию команд и распределение задач.",
-     "why": "Это показывает, что ИИ уже влияет на корпоративную стратегию на самом верхнем уровне, а не только на интерфейсы продуктов. Для рынка это маркер того, как крупные компании пересматривают численность, роли и процессы под новую технологическую волну.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-     "tag": "корпорации",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/"
-      },
-      {
-       "name": "WIRED AI",
-       "url": "https://www.wired.com/story/inside-nvidias-first-all-hands-without-jensen-huang-as-ceo/"
-      }
-     ]
-    },
-    {
-     "title": "ИИ усиливает и защиту, и уязвимость критической инфраструктуры",
-     "summary": "Наделла отдельно подчеркнул, что значительная часть критической инфраструктуры остается по сути «непатчабельной», а ИИ одновременно усиливает и защиту, и риски. На фоне этого звучат предупреждения о росте AI-атак и уязвимости старых систем, которые нельзя быстро обновить без серьезных последствий.",
-     "why": "Тема важна, потому что ИИ все чаще входит в контур безопасности, а значит любая уязвимость масштабируется быстрее. Для аудитории это прямой сигнал: инфраструктурные риски теперь нужно оценивать с учетом ИИ-ускорения и старого технического долга.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/"
-      },
-      {
-       "name": "WIRED AI",
-       "url": "https://www.wired.com/story/artex-ai-hacking-tools/"
-      }
-     ]
-    },
-    {
-     "title": "Школьные округа США ищут альтернативы Google из-за навязанных ИИ-функций",
-     "summary": "Крупнейшие школьные округа США рассматривают отказ от Google Search после того, как компания увязала отключение ИИ-функций с отключением поиска. В ответ Google, похоже, усиливает давление на пользователей образовательных сервисов, одновременно расширяя ИИ-интеграцию в поиск и связанные продукты.",
-     "why": "Это важный кейс о том, как встраивание ИИ в базовые сервисы может вызвать отток пользователей и конфликт с образовательными клиентами. Для рынка это пример того, что монетизация ИИ в массовых продуктах уже упирается в вопросы выбора, контроля и зависимости от платформы.",
-     "source": "The Verge AI",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-     "tag": "продукты",
-     "extra": [
-      {
-       "name": "The Verge AI",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google"
-      },
-      {
-       "name": "TechCrunch AI",
-       "url": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode/"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-19T04:57:54.682797Z",
-   "generated_label": "19.11.2026 07:57"
   }
  ]
 }
