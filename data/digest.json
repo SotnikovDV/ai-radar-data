@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-24T04:40:03.677974Z",
+ "updated": "2026-12-25T04:40:03.949797Z",
  "issues": [
+  {
+   "date": "2026-12-25",
+   "intro": "Главная тема суток — ускорение повседневных ИИ-инструментов и переход от экспериментов к прикладным внедрениям: от разработки и поддержки к аудио, интерфейсам и агентным сценариям. Одновременно в материалах заметен и обратный тренд — рост вопросов к качеству, безопасности и реальной ценности таких систем.",
+   "stories": [
+    {
+     "title": "Нейросети уже вытесняют переводчика, но без редактора пока не справляются",
+     "summary": "Автор с 20-летним опытом научно‑технического перевода пишет, что рынок сильно изменился: от переводчиков всё чаще ждут не первичного перевода, а постредактуры текстов, созданных авторами или нейросетями. Он описывает, как инструменты эволюционировали от словарей и CAT-систем к большим языковым моделям, но подчёркивает, что ошибки ИИ по-прежнему бывают серьёзными.",
+     "why": "Это хороший маркер того, как ИИ меняет беловоротничковую работу: не просто автоматизирует её, а перестраивает сам процесс. Для аудитории AI Radar это сигнал, что ценность смещается от «генерации» к контролю качества и верификации.",
+     "source": "Хабр: ИИ",
+     "url": "https://habr.com/ru/articles/1124868/?utm_campaign=1124868&utm_source=habrahabr&utm_medium=rss",
+     "tag": "модели",
+     "extra": [
+      {
+       "name": "Хабр: ИИ",
+       "url": "https://habr.com/ru/articles/1124868/?utm_campaign=1124868&utm_source=habrahabr&utm_medium=rss"
+      }
+     ]
+    },
+    {
+     "title": "OpenAI добавила в ChatGPT и Codex генерацию звука, музыки и диалогов",
+     "summary": "OpenAI показала, как прямо в ChatGPT и Codex генерировать звуки, музыку, речь и диалоги для игр и анимации по текстовому описанию. Функция, по данным подборки, доступна на платных тарифах ChatGPT начиная с Go и нацелена на ускорение креативных сценариев без отдельного аудиопайплайна.",
+     "why": "Это расширяет ChatGPT из текстового инструмента в более универсальную креативную платформу. Для рынка это важно, потому что аудиогенерация становится встроенной функцией рабочих процессов, а не отдельным продуктом.",
+     "source": "Хабр: ИИ",
+     "url": "https://habr.com/ru/articles/1124842/?utm_campaign=1124842&utm_source=habrahabr&utm_medium=rss",
+     "tag": "мультимодальность",
+     "extra": [
+      {
+       "name": "Хабр: ИИ",
+       "url": "https://habr.com/ru/articles/1124842/?utm_campaign=1124842&utm_source=habrahabr&utm_medium=rss"
+      }
+     ]
+    },
+    {
+     "title": "Microsoft переписала часть Photos в Windows 11 с помощью Claude и Copilot",
+     "summary": "Microsoft признала, что использовала Claude Code и затем GitHub Copilot при переработке встроенного в Windows 11 приложения «Фотографии». По данным подборки, значительная часть интерфейса и фронтенда была сделана с помощью ИИ‑агентов, что показывает переход от демонстраций к реальному корпоративному коду.",
+     "why": "Это один из самых заметных примеров того, как крупный вендор публично нормализует ИИ в продуктовой разработке. Для разработчиков и менеджеров это сигнал, что agentic coding уже используется не только в стартапах, но и в массовых ОС-приложениях.",
+     "source": "Хабр: ИИ",
+     "url": "https://habr.com/ru/articles/1124786/?utm_campaign=1124786&utm_source=habrahabr&utm_medium=rss",
+     "tag": "агенты",
+     "extra": [
+      {
+       "name": "Хабр: ИИ",
+       "url": "https://habr.com/ru/articles/1124786/?utm_campaign=1124786&utm_source=habrahabr&utm_medium=rss"
+      },
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      }
+     ]
+    },
+    {
+     "title": "Claude 5.6 перестал гарантировать JSON по схеме в API",
+     "summary": "Anthropic изменила поведение Claude Opus 5.6 и Sonnet 5.6, переведя API на Structured Outputs v2: теперь ответ модели больше не гарантированно совпадает с заданной JSON-схемой. В подборке это названо ломаюшим изменением, которое затрагивает JSON-ответы и strict tool use, а приложениям советуют обновляться заранее.",
+     "why": "Это важная новость для всех, кто строит продукты поверх LLM и зависит от строго структурированного вывода. Она показывает, что даже сильные модели могут вносить риски несовместимости в рабочие пайплайны и интеграции.",
+     "source": "Хабр: Машинное обучение",
+     "url": "https://habr.com/ru/articles/1124746/?utm_campaign=1124746&utm_source=habrahabr&utm_medium=rss",
+     "tag": "безопасность",
+     "extra": [
+      {
+       "name": "Хабр: ИИ",
+       "url": "https://habr.com/ru/articles/1124746/?utm_campaign=1124746&utm_source=habrahabr&utm_medium=rss"
+      },
+      {
+       "name": "Хабр: Машинное обучение",
+       "url": "https://habr.com/ru/companies/selectel/articles/1124656/?utm_campaign=1124656&utm_source=habrahabr&utm_medium=rss"
+      }
+     ]
+    },
+    {
+     "title": "Rabbit R1 получил «вторую жизнь» после обновления до OS3",
+     "summary": "Rabbit обновила R1 и назвала это «rebirth»: устройство получило OS3 — агентную операционную систему, уже выходившую ранее на macOS, Windows и Linux. По сути, компания пытается перезапустить неудачно принятый гаджет через более зрелый софт и сценарии управления агентами.",
+     "why": "Это показательный кейс для рынка AI-гаджетов: слабое железо можно попытаться спасти сильной софтверной стратегией. Для читателей AI Radar это сигнал, что борьба за ИИ-устройства смещается в сторону экосистемы и агентных интерфейсов, а не только корпуса и чипа.",
+     "source": "The Verge AI",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "tag": "устройства",
+     "extra": [
+      {
+       "name": "The Verge AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      }
+     ]
+    }
+   ],
+   "generated_at": "2026-12-25T04:44:19.041963Z",
+   "generated_label": "25.12.2026 07:44"
+  },
   {
    "date": "2026-12-24",
    "intro": "Главная тема дня — быстрый переход от отдельных ИИ-моделей к управляемым агентным системам, где на первый план выходят контроль, безопасность и операционная эффективность. На этом фоне особенно заметны новости о внутренней отчётности Anthropic, новых защитных механизмах в AWS, а также о релизах и практиках работы с открытыми моделями и агентами.",
@@ -2832,104 +2918,6 @@
    ],
    "generated_at": "2026-11-25T04:43:01.470922Z",
    "generated_label": "25.11.2026 07:43"
-  },
-  {
-   "date": "2026-11-24",
-   "intro": "Главная тема дня — ускорение перехода ИИ из «моделей» в прикладные системы: от агентного код-ревью и защиты инфраструктуры до более глубоких архитектур и новых способов управления веб- и поисковым трафиком. На этом фоне заметны и несколько крупных корпоративных сюжетов, включая возвращение Дженсена Хуанга в Nvidia и запуск новых продуктов вокруг ИИ-инфраструктуры.",
-   "stories": [
-    {
-     "title": "OpenAI и Cisco представили Shirudo для защиты Linux-систем во время патчей",
-     "summary": "OpenAI и Cisco представили Shirudo — open-source runtime для Linux, который помогает защищать работающие системы во время установки патчей и без перезапуска. Проект использует eBPF и позиционируется как средство защиты инфраструктуры в реальном времени.",
-     "why": "Это важный сигнал, что ИИ-сфера выходит за рамки моделей и добирается до базовой инфраструктурной безопасности. Для аудитории AI Radar это значит, что следующий этап конкуренции идет не только за качество моделей, но и за то, кто лучше встроит ИИ в защиту продакшена.",
-     "source": "OpenAI News",
-     "url": "https://openai.com/index/introducing-shirudo",
-     "tag": "безопасность",
-     "extra": [
-      {
-       "name": "OpenAI и Cisco запускают Shirudo",
-       "url": "https://www.openai.com/index/introducing-shirudo/"
-      },
-      {
-       "name": "Cisco и OpenAI: Shirudo",
-       "url": "https://investor.cisco.com/news/news-details/2026/Cisco-and-OpenAI-Launch-Shirudo-A-New-Project-to-Safeguard-Agentic-AI/default.aspx"
-      }
-     ]
-    },
-    {
-     "title": "Anthropic выпустила Claude Ship для автономного ревью и апрува кода",
-     "summary": "Anthropic запустила Claude Ship — набор инструментов, который позволяет ИИ-агентам ревьюить код, исправлять его и утверждать изменения по заданным политикам команды. В пакет входят этапы Code Review, PR Steward и Claude Approvals, чтобы частично автоматизировать путь pull request до мержа.",
-     "why": "Это один из самых практичных шагов к массовому внедрению coding agents в команды разработки. Для рынка это означает, что ИИ все глубже входит в CI/CD и начинает влиять на скорость релизов и процессы контроля качества.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-     "tag": "агенты",
-     "extra": [
-      {
-       "name": "Claude Ship — официальный анонс Anthropic",
-       "url": "https://claude.com/resources/articles/introducing-claude-ship"
-      },
-      {
-       "name": "ZDNET: как попробовать Claude Ship",
-       "url": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/"
-      }
-     ]
-    },
-    {
-     "title": "Nvidia вернула Дженсена Хуанга на пост CEO",
-     "summary": "Совет директоров Nvidia единогласно восстановил Дженсена Хуанга на постах президента, CEO и члена совета директоров. Новость вызвала резкую реакцию рынка, а вокруг решения продолжает идти обсуждение из-за политического и корпоративного контекста.",
-     "why": "Nvidia остается ключевым игроком всей ИИ-экономики, поэтому кадровые решения компании моментально отражаются на рынке и на цепочке поставок ИИ-чипов. Для читателей это важный сигнал о стабильности или нестабильности одного из главных центров силы в индустрии.",
-     "source": "TechCrunch AI",
-     "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-     "tag": "Nvidia",
-     "extra": [
-      {
-       "name": "Nvidia пресс-релиз о возвращении Хуанга",
-       "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
-      },
-      {
-       "name": "BBC: возвращение Хуанга в Nvidia",
-       "url": "https://www.bbc.com/news/live/crd61y5dwqgpt?post=asset:1b13d8db-a491-498e-ae6b-43c332c31e2d"
-      }
-     ]
-    },
-    {
-     "title": "Google показала архитектуру, ускоряющую обучение трансформеров до 5 раз",
-     "summary": "Google опубликовала исследование DeepCrossAttention, которое улучшает residual connections в трансформерах и позволяет ускорять обучение в отдельных конфигурациях до 5 раз. Идея в том, что токены могут избирательно обращаться к представлениям предыдущих слоев, а не просто складывать их по стандартной схеме.",
-     "why": "Такие архитектурные улучшения напрямую влияют на стоимость обучения и качество будущих моделей. Это важно для всех, кто следит за тем, куда движется индустрия: большее качество при меньших вычислениях меняет экономику ИИ.",
-     "source": "Google Research",
-     "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-     "tag": "модели",
-     "extra": [
-      {
-       "name": "Google Research: Supercharging transformer residual connections",
-       "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
-      },
-      {
-       "name": "Google DeepMind: faster quantum algorithms with agents",
-       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
-      }
-     ]
-    },
-    {
-     "title": "Google сделала Search AI Mode глубже персонализированным",
-     "summary": "Google расширила Personal Intelligence в Search AI Mode, подключив к ответам данные из Drive, Wallet, Gmail, Photos и Calendar. Поисковик становится более персональным за счет собственной экосистемы пользователя, а ответы — более контекстными.",
-     "why": "Это усиливает тренд на переход от универсального поиска к персональным ИИ-ассистентам, которые опираются на личные данные пользователя. Для рынка это означает новый уровень конкуренции за контекст и приватность.",
-     "source": "Google AI Blog",
-     "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-     "tag": "поиск",
-     "extra": [
-      {
-       "name": "Google AI Blog: Personalized Search",
-       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
-      },
-      {
-       "name": "TechCrunch: AI Mode taps Drive and Wallet",
-       "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/"
-      }
-     ]
-    }
-   ],
-   "generated_at": "2026-11-24T05:06:05.334467Z",
-   "generated_label": "24.11.2026 08:06"
   }
  ]
 }
